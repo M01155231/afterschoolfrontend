@@ -341,4 +341,11 @@ input[type="text"] {
   border-radius: 5px;
   font-size: 16px;
 }
+.sorting select {
+  padding: 10px;
+  border: 1px solid grey;
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: white;
+}
 </style>
