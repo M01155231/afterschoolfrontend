@@ -49,7 +49,7 @@
        </div>      
       
        <div class="lessons-grid">
-      
+      <p v-if="sortedLessons.length === 0">No lessons found.</p>
        <div class="lesson-card" v-for="lesson in sortedLessons" :key="lesson.id">
       
         <img :src="'/afterschoolfrontend' + lesson.image" :alt="lesson.alt">
