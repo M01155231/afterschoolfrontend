@@ -1,44 +1,35 @@
-# frontend
+# AfterSchool
 
-This template should help get you started developing with Vue 3 in Vite.
+## CST3144 Full Stack Development Coursework
 
-## Recommended IDE Setup
+AfterSchool is a web application that allows students to browse, search, sort and book after-school lessons.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Coursework Links
 
-## Recommended Browser Setup
+### Frontend GitHub Repository
+https://github.com/Mustafe100/afterschoolfrontend
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+### Live Frontend Website
+https://mustafe100.github.io/afterschoolfrontend/
 
-## Customize configuration
+### Backend GitHub Repository
+https://github.com/Mustafe100/afterschoolbackend
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+### Render API - All Lessons
+https://afterschoolbackend-efxo.onrender.com/lessons
 
-## Project Setup
+## Technologies Used
 
-```sh
+- Vue.js
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- Express.js
+- MongoDB Atlas
+
+## Running the Frontend Locally
+
 npm install
-```
 
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
