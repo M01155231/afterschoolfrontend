@@ -69,7 +69,8 @@
         </div>
        </div>
           <h2 id="about">About Us</h2>
-             <p>AfterSchool provides educational and fun activities for students.</p>
+             <p>AfterSchool provides a range of educational and recreational activities for students. Students can browse lessons, compare
+              prices and locations, and book available spaces online.</p>
         </main>
         <main v-else>
 
