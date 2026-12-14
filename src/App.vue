@@ -52,7 +52,7 @@
       
        <div class="lesson-card" v-for="lesson in sortedLessons" :key="lesson.id">
       
-        <img :src="lesson.image" :alt="lesson.alt">
+        <img :src="'/afterschoolfrontend' + lesson.image" :alt="lesson.alt">
 
         <h3>{{ lesson.subject }}</h3>
 
