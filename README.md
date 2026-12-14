@@ -16,7 +16,7 @@ https://m01155231.github.io/afterschoolfrontend/
 https://github.com/M01155231/afterschoolbackend
 
 ### Render API - All Lessons
-https://afterschoolbackend-efxo.onrender.com/lessons
+https://m01155231-afterschoolbackend.onrender.com/lessons
 
 ## Technologies Used
 

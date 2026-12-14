@@ -195,7 +195,7 @@ export default {
   },
   
   created: function() {
-  fetch("https://afterschoolbackend-efxo.onrender.com/lessons")
+  fetch("https://m01155231-afterschoolbackend.onrender.com/lessons")
     .then(response => response.json())
     .then(data => {
       this.lessons = data;
@@ -273,13 +273,13 @@ export default {
         spaces: this.cart.length
     };
 
-    let response = await fetch("https://afterschoolbackend-efxo.onrender.com/orders", {
-        method: "POST",
-        headers: {
-            "Content-Type": "application/json"
-        },
-        body: JSON.stringify(order)
-    });
+    let response = await fetch("https://m01155231-afterschoolbackend.onrender.com/orders", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify(order)
+});
 
     if (response.ok) {
         for (let lesson of this.lessons) {
@@ -288,8 +288,7 @@ export default {
     if (count > 0) {
         let spaces = lesson.spaces - count;
 
-        let update = await fetch(
-            "https://afterschoolbackend-efxo.onrender.com/lessons/" + lesson.id,
+        let update = await fetch("https://m01155231-afterschoolbackend.onrender.com/lessons/" + lesson.id,+ lesson.id,
             {
                 method: "PUT",
                 headers: {
