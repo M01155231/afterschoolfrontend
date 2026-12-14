@@ -348,4 +348,12 @@ input[type="text"] {
   font-size: 16px;
   background-color: white;
 }
+
+button:disabled {
+  background-color: grey;
+  cursor: not-allowed;
+}
+
 </style>
+  
+
