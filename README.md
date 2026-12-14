@@ -7,13 +7,13 @@ AfterSchool is a web application that allows students to browse, search, sort an
 ## Coursework Links
 
 ### Frontend GitHub Repository
-https://github.com/Mustafe100/afterschoolfrontend
+https://github.com/M01155231/afterschoolfrontend
 
 ### Live Frontend Website
-https://mustafe100.github.io/afterschoolfrontend/
+https://m01155231.github.io/afterschoolfrontend/
 
 ### Backend GitHub Repository
-https://github.com/Mustafe100/afterschoolbackend
+https://github.com/M01155231/afterschoolbackend
 
 ### Render API - All Lessons
 https://afterschoolbackend-efxo.onrender.com/lessons
