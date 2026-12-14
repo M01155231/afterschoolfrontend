@@ -335,4 +335,10 @@ button {
   border-radius: 6px;
   cursor: pointer;
 }
+input[type="text"] {
+  padding: 10px;
+  border: 1px solid grey;
+  border-radius: 5px;
+  font-size: 16px;
+}
 </style>
