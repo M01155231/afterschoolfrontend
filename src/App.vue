@@ -96,6 +96,8 @@
     </template>
 
 <script>
+
+
 export default {
   data() {
     return {
@@ -105,6 +107,7 @@ export default {
       showProduct: true,
       attribute: "Subject",
       order: "Ascending",
+      search: "",
       lessons: [],
       };
   },
@@ -126,7 +129,10 @@ export default {
             sortedLessons: function() {
              let attribute = this.attribute;
              let order = this.order;
-             let lessons = [...this.lessons];
+             let lessons = this.lessons.filter(lesson =>
+             lesson.subject.toLowerCase().includes(this.search.toLowerCase()) ||
+            lesson.location.toLowerCase().includes(this.search.toLowerCase())
+           );
              let vue = this;
 
              function compare(a,b) {
